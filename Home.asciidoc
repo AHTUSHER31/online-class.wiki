@@ -1,0 +1,43 @@
+<html>  
+<head>         
+    <title>
+        My first php 
+    </title>
+    </head>    
+    <body>
+       <?php 
+        $roll = 3;
+        
+        ?>
+        <h1> My roll
+    number is <?php echo $roll; ?> </h1><br>
+        <?php 
+        
+        $city = 'Dhaka or Mymensingh';
+        echo '<h1>The most beautyfull city is '.$city.'  </h1>';
+        
+        ?>
+        <br>
+        <?php 
+            $new = 'dhaka';
+        ?>
+        
+        <?php if($new =='dhaka'){
+    echo '<h1> the most beautyfull city is dhaka</h1>';
+        
+        }else{
+    echo '<h2> We dont know </h2>';
+    
+        }
+    ?> 
+       
+          
+    <?php 
+        $citys = array('dhaka','Khuna','Barisal');
+        echo '<h1> the secound cityes is '.$citys[2].'</h1>';
+        
+        
+         ?>   
+        
+    </body>   
+</html>
